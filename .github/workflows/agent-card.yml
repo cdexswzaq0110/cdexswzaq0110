@@ -1,0 +1,63 @@
+name: Build agent card + feed
+
+# Rebuilds assets/agent-card.svg and the README feed once a day, on demand,
+# and whenever the generator changes. Commits made with GITHUB_TOKEN never
+# trigger other workflows, so this cannot loop.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 22 * * *"   # 06:17 Asia/Taipei
+  push:
+    branches:
+      - main
+    paths:
+      - scripts/gen_agent_card.py
+      - .github/workflows/agent-card.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: agent-card
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Generate card and feed
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/gen_agent_card.py
+
+      - name: Validate SVG
+        run: |
+          python - <<'PY'
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+
+          svg = Path("assets/agent-card.svg").read_text(encoding="utf-8")
+          ET.fromstring(svg)
+          assert "<script" not in svg.lower(), "SVG must stay script free"
+          assert "<animate" not in svg.lower(), "SVG must stay SMIL free"
+          print("ok: %.1f KB" % (len(svg.encode()) / 1024))
+          PY
+
+      - name: Commit
+        run: |
+          if [ -z "$(git status --porcelain assets/agent-card.svg README.md)" ]; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/agent-card.svg README.md
+          git commit -m "chore: refresh agent card and feed [skip ci]"
+          git push

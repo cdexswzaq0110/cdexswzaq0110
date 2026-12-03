@@ -27,264 +27,56 @@ Repo: cdexswzaq0110/cdexswzaq0110
   <img src="./megumi.webp" alt="Megumi Katou GIF" width="640" />
 </p>
 
-
 <p align="center">
-  <b>Build systems.<br/>Study deeply.<br/>Ship clearly.</b>
+  <a href="https://github.com/cdexswzaq0110/Agora">
+    <img src="./assets/agent-card.svg" width="100%" alt="Terminal card: TerryH, LLM Agent / AI Engineer. Agora pipeline and live GitHub stats." />
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://cdexswzaq0110.github.io/">
-    <img src="https://img.shields.io/badge/GitHub-cdexswzaq0110-181717?style=flat&logo=github" />
-  </a>
-  <a href="https://www.linkedin.com/in/%E6%A8%BA%E8%A3%95-%E9%BB%83-terryh/">
-    <img src="https://img.shields.io/badge/LinkedIn-Huang%20Hua%20Yu-0A66C2?style=flat&logo=linkedin&logoColor=white" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=cdexswzaq0110&label=Profile%20views&color=F4DDDF&style=flat" />
+  <a href="https://cdexswzaq0110.github.io/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/%E6%A8%BA%E8%A3%95-%E9%BB%83-terryh/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:cdexswzaq0110@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=cdexswzaq0110&label=views&color=db5a86&style=flat-square" alt="Profile views" />
 </p>
 
----
+I build the harness around coding agents: the part that decides what "done" means and proves it. I came from ML, where I learned not to trust a number I can't trace back to its computation.
 
-## Research Notebook
+**Lately I've been building**
 
+- **[Agora](https://github.com/cdexswzaq0110/Agora)**: Claude Code and Codex working as one team. Cross-model review, sealed acceptance criteria, worktree isolation. Ships as a desktop app, PWA, VS Code extension and MCP server.
+- **[Agent Kernel](https://github.com/cdexswzaq0110/Agent-System-Design)**: an OS-inspired multi-agent runtime covering the agent loop, routing, evals, tracing and guardrails, with 68 offline tests.
+- **[Serendipity-Epiphany](https://github.com/cdexswzaq0110/Serendipity-Epiphany)**: turns lessons from real failures into rules, skills and hooks for Claude Code, with a [Codex edition](https://github.com/cdexswzaq0110/Serendipity-Epiphany-Codex).
+- **[ThermoForge](https://github.com/cdexswzaq0110/ThermoForge)**: a physics-AI surrogate with an LLM copilot that never makes up a number.
+
+<!-- feed:start -->
 <table>
+<tr><th>🚀 Latest releases</th><th>🛠 Recent commits</th></tr>
 <tr>
-<td width="62%" valign="top">
+<td valign="top">
 
-### About me
-
-I build practical machine learning projects with a focus on tabular modeling, feature engineering, model evaluation, and clean Python/C++ implementation.
-
-My current goal is to become a Machine Learning Engineer who can connect data preparation, model training, validation, and deployment into reproducible engineering workflows.
-
-```txt
-Machine Learning  →  Feature Engineering  →  Model Evaluation
-Algorithms        →  Data Structures       →  Problem Solving
-Software Systems  →  Docker / Linux        →  Deployment Basics
-```
+<a href="https://github.com/cdexswzaq0110/Agora/releases/tag/v0.8.1"><b>Agora</b> v0.8.1</a> <sub>11-29</sub><br/><a href="https://github.com/cdexswzaq0110/VeloGuard/releases/tag/v1.0.0"><b>VeloGuard</b> v1.0.0</a> <sub>08-12</sub>
 
 </td>
-<td width="33%" valign="top">
+<td valign="top">
 
-### Current focus
-
-- End-to-end ML pipelines
-- Regression modeling and ensemble methods
-- Cross-validation and error analysis
-- C++ data structures and algorithms
-- Docker, Linux, Git, and MLOps fundamentals
+<a href="https://github.com/cdexswzaq0110/Agora/commit/2c6744fbb2e1fc869b91b19f11dd7cbb1d1e8c0f"><b>Agora</b></a> 隔離執行：容器弄不壞本機——獨立… <sub>12-02</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/d9d8a6d8ea84a8e0c6b20287c02f2561580029b4"><b>Agora</b></a> 隔離執行（Docker）：實作者的 C… <sub>12-02</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/3a1d218ff14908fb2da38e66d5ba79cb09f435a7"><b>Agora</b></a> README：加上封面圖 <sub>12-02</sub><br/><a href="https://github.com/cdexswzaq0110/Serendipity-Epiphany-Codex/commit/a161a873f3da63214c51178ebc0904ec6841df80"><b>Serendipity-Epiphany-Codex</b></a> SE-Codex 0.4.1：skill 同步到 S… <sub>12-01</sub><br/><a href="https://github.com/cdexswzaq0110/Serendipity-Epiphany/commit/98ba15f4da1f682443d56579849ed1615d04e8f1"><b>Serendipity-Epiphany</b></a> 同步產物：.claude/skills 的 ma… <sub>12-01</sub>
 
 </td>
 </tr>
 </table>
+<sub>Auto-updated daily by <code>scripts/gen_agent_card.py</code> · public repos only · last run 2026-12-03</sub>
+<!-- feed:end -->
 
----
-## Featured Projects
+<details>
+<summary><b>Earlier ML work</b></summary>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<br/>
 
-### [OrdoStack](https://github.com/cdexswzaq0110/Ordostack)
+[SignalWeave](https://github.com/cdexswzaq0110/SignalWeave) (recommender with 31 self-checks) · [Skin-Lesion-Vision](https://github.com/cdexswzaq0110/Skin-Lesion-Vision) (frozen-holdout evaluation, explainability) · [VeloGuard](https://github.com/cdexswzaq0110/VeloGuard) (forecasting → rebalancing decisions) · [OrdoStack](https://github.com/cdexswzaq0110/Ordostack) (scheduling + ML duration prediction) · [House Prices](https://github.com/cdexswzaq0110/House-Prices-Advanced-Regression-Techniques) · [Titanic Control Tower](https://github.com/cdexswzaq0110/Titanic-ML-Control-Tower) · [DSA in C++](https://github.com/cdexswzaq0110/Data-Structures-Algorithms)
 
-A local-first daily planner that combines task scheduling, execution tracking, analytics, and ML-based duration prediction in a Dockerized multi-service system.
+<p align="center"><img src="https://leetcard.jacoblin.cool/cdexswzaq0110?theme=dark&font=Karma&ext=contest" alt="LeetCode stats" /></p>
 
-**Focus**
+</details>
 
-- FastAPI service architecture
-- Scheduling and task prioritization
-- ML duration prediction and retraining
-- MySQL and Docker Compose
-- End-to-end testing and documentation
-
-</td>
-<td width="50%" valign="top">
-
-### [VeloGuard](https://github.com/cdexswzaq0110/VeloGuard)
-
-An uncertainty-aware bike-share forecasting and rebalancing decision system that turns station-level demand predictions into operational risk scores and capacity-safe transfer recommendations.
-
-**Focus**
-
-- Station-level demand forecasting
-- Time-aware validation and uncertainty estimation
-- Live GBFS ingestion and station reconciliation
-- Constraint-aware rebalancing decisions
-- FastAPI and React operator dashboard
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### [Titanic ML Control Tower](https://github.com/cdexswzaq0110/titanic_restful_project)
-
-An end-to-end machine learning web application for training, comparing, versioning, and serving Titanic survival models through REST APIs.
-
-**Focus**
-
-- Scikit-learn pipelines
-- Model evaluation and GridSearchCV
-- Flask REST API and Ajax
-- Model versioning and batch prediction
-- What-if analysis and feature importance
-
-</td>
-<td width="50%" valign="top">
-
-### [House Prices ML Pipeline](https://github.com/cdexswzaq0110/House-Prices-Advanced-Regression-Techniques)
-
-An end-to-end regression project for Kaggle House Prices, combining robust feature engineering, strict cross-validation, model ensembling, calibration, and reproducible MLOps tracking.
-
-**Focus**
-
-- Fold-local preprocessing and feature engineering
-- Repeated stratified cross-validation
-- Lasso, XGBoost, and Huber GBR ensemble
-- Out-of-fold blending and model calibration
-- MLflow tracking and reproducible submissions
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### [Build Moat System Design Portfolio](https://github.com/cdexswzaq0110/build-moat-system-design-portfolio)
-
-A system design portfolio project focused on backend engineering, API design, and practical software architecture.
-
-**Focus**
-
-- System design practice
-- Backend architecture
-- API design
-- Engineering documentation
-- Portfolio project development
-
-</td>
-<td width="50%" valign="top">
-
-### [Data Structures and Algorithms](https://github.com/cdexswzaq0110/DSA)
-
-C++ implementations for data structures, algorithms, and competitive programming.
-
-**Focus**
-
-- Trees and graphs
-- Dynamic programming
-- String matching
-- CLRS-style practice
-- Clean C++ implementation
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### [ESP8266 Distance System](https://github.com/cdexswzaq0110/Arduino_obstacle_avoidance)
-
-IoT distance measurement system using ESP8266 and ultrasonic sensing.
-
-**Focus**
-
-- Embedded C++
-- Ultrasonic sensor
-- Low-pass filtering
-- Buzzer feedback
-- Wi-Fi web display
-
-</td>
-<td width="50%" valign="top">
-
-### [More Projects](https://github.com/cdexswzaq0110?tab=repositories)
-
-Additional machine learning, deep learning, and engineering workflow projects.
-
-**Repositories**
-
-- [deep-learning-labs](https://github.com/cdexswzaq0110/deep-learning-labs) — Deep learning projects and experiments
-- [machine-learning-labs](https://github.com/cdexswzaq0110/machine-learning-labs) — Machine learning practice and experiments
-- [Serendipity — Epiphany](https://github.com/cdexswzaq0110/Serendipity-Epiphany) — Reusable AI-assisted engineering workflows
-
-</td>
-</tr>
-</table>
-
----
-## Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,cs,fastapi,anaconda,tensorflow,opencv,git,github,linux,docker,mysql,postgresql" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Machine%20Learning-2563eb?style=flat" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/XGBoost-FF6600?style=flat" />
-  <img src="https://img.shields.io/badge/LightGBM-02569B?style=flat" />
-  <img src="https://img.shields.io/badge/CatBoost-FFCC00?style=flat" />
-</p>
-
----
-## LeetCode
-
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/cdexswzaq0110?theme=dark&font=Karma&ext=contest" />
-</p>
-
----
-
-## Learning Map
-
-```txt
-AI / ML Engineering
-├── Data analysis, preprocessing and visualization
-├── Feature engineering and dimensionality reduction
-├── Machine learning, validation and ensemble methods
-├── Deep learning, CNNs and transfer learning
-├── NLP, transformers, embeddings and semantic search
-├── LLM applications, RAG, agents and evaluation
-└── MLOps, APIs, Docker and model monitoring
-
-Computer Science Foundations
-├── Data Structures & Algorithms
-├── Linear Algebra & Discrete Mathematics
-└── Operating Systems & Computer Architecture
-
-Software Engineering
-├── Git / GitHub, Linux and Docker
-├── Backend development and system design
-├── PostgreSQL and MySQL
-└── Testing and reproducible development
-```
-
----
-
-## Engineering Statement
-
-I believe strong machine learning engineers should understand not only how to use tools, but also the principles behind them.
-
-My goal is to grow into an engineer who can combine **programming ability**, **algorithmic thinking**, **mathematical foundations**, and **real-world ML system development**.
-
-<p align="center">
-  <b>Let’s build something useful.</b>
-</p>
-
----
-
-## Contact Me
-
-If you would like to connect, discuss machine learning, algorithms, software engineering, or potential collaboration, feel free to reach out.
-
-<p align="left">
-  <a href="mailto:cdexswzaq0110@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-cdexswzaq0110-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://www.linkedin.com/in/%E6%A8%BA%E8%A3%95-%E9%BB%83-terryh/">
-    <img src="https://img.shields.io/badge/LinkedIn-Huang%20Hua%20Yu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
+<p align="center"><sub>Build systems. Study deeply. Ship clearly.</sub></p>
