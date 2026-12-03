@@ -49,6 +49,29 @@ I build the harness around coding agents: the part that decides what "done" mean
 - **[Serendipity-Epiphany](https://github.com/cdexswzaq0110/Serendipity-Epiphany)**: turns lessons from real failures into rules, skills and hooks for Claude Code, with a [Codex edition](https://github.com/cdexswzaq0110/Serendipity-Epiphany-Codex).
 - **[ThermoForge](https://github.com/cdexswzaq0110/ThermoForge)**: a physics-AI surrogate with an LLM copilot that never makes up a number.
 
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/cdexswzaq0110/Agora"><img src="./assets/showcase/agora.webp" width="100%" alt="Agora cover" /></a>
+<p align="center"><b><a href="https://github.com/cdexswzaq0110/Agora">Agora</a></b><br/><sub>Claude Code × Codex development harness</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/cdexswzaq0110/ThermoForge"><img src="./assets/showcase/thermoforge.webp" width="100%" alt="ThermoForge: solver vs surrogate vs error" /></a>
+<p align="center"><b><a href="https://github.com/cdexswzaq0110/ThermoForge">ThermoForge</a></b><br/><sub>Physics-AI surrogate + LLM design copilot</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/cdexswzaq0110/VeloGuard"><img src="./assets/showcase/veloguard.webp" width="100%" alt="VeloGuard network command dashboard" /></a>
+<p align="center"><b><a href="https://github.com/cdexswzaq0110/VeloGuard">VeloGuard</a></b><br/><sub>Uncertainty-aware forecasting → rebalancing decisions</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/cdexswzaq0110/Ordostack"><img src="./assets/showcase/ordostack.webp" width="100%" alt="OrdoStack daily planning dashboard" /></a>
+<p align="center"><b><a href="https://github.com/cdexswzaq0110/Ordostack">OrdoStack</a></b><br/><sub>Scheduling algorithms + ML duration prediction</sub></p>
+</td>
+</tr>
+</table>
+
 <!-- feed:start -->
 <table>
 <tr><th>🚀 Latest releases</th><th>🛠 Recent commits</th></tr>
@@ -67,6 +90,36 @@ I build the harness around coding agents: the part that decides what "done" mean
 </table>
 <sub>Auto-updated daily by <code>scripts/gen_agent_card.py</code> · public repos only · last run 2026-12-03</sub>
 <!-- feed:end -->
+
+#### 🧪 Lessons from the field
+
+<!-- lessons:start -->
+<sub><b>52</b> lessons across my agent repos, each written down when something actually broke, so the same failure is caught next time.</sub>
+
+| # | Lesson | Repo | Date |
+|---|---|---|---|
+| <a href="https://github.com/cdexswzaq0110/Agora/blob/HEAD/docs/lessons/0022-skill-named-a-reference-the-model-could-not-read.md"><code>0022</code></a> | Skill named a reference the model could not read | Agora | <sub>12-02</sub> |
+| <a href="https://github.com/cdexswzaq0110/Agora/blob/HEAD/docs/lessons/0021-review-parser-rejected-two-real-answers.md"><code>0021</code></a> | Review parser rejected two real answers | Agora | <sub>12-02</sub> |
+| <a href="https://github.com/cdexswzaq0110/Serendipity-Epiphany/blob/HEAD/docs/lessons/0019-one-working-example-is-not-an-evaluation.md"><code>0019</code></a> | One working example is not an evaluation | Serendipity-Epiphany | <sub>11-30</sub> |
+| <a href="https://github.com/cdexswzaq0110/ThermoForge/blob/HEAD/docs/lessons/0005-a-project-does-not-modify-its-tooling.md"><code>0005</code></a> | A project does not modify its tooling | ThermoForge | <sub>09-07</sub> |
+| <a href="https://github.com/cdexswzaq0110/Agent-System-Design/blob/HEAD/docs/lessons/0006-extension-points-need-failure-paths.md"><code>0006</code></a> | Extension points need failure paths | Agent Kernel | <sub>—</sub> |
+<!-- lessons:end -->
+
+#### 🧰 Toolbox
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,rust,ts,cpp,pytorch,sklearn,fastapi,react,tauri,docker,githubactions,linux,postgres,mysql&theme=dark" alt="Python, Rust, TypeScript, C++, PyTorch, scikit-learn, FastAPI, React, Tauri, Docker, GitHub Actions, Linux, PostgreSQL, MySQL" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/Codex%20CLI-111111?style=flat-square" alt="Codex CLI" />
+  <img src="https://img.shields.io/badge/MCP-111111?style=flat-square" alt="MCP" />
+  <img src="https://img.shields.io/badge/Anthropic%20API-191919?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic API" />
+  <img src="https://img.shields.io/badge/RAG-6f42c1?style=flat-square" alt="RAG" />
+  <img src="https://img.shields.io/badge/LLM%20evals-db5a86?style=flat-square" alt="LLM evals" />
+  <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow" />
+  <img src="https://img.shields.io/badge/XGBoost-FF6600?style=flat-square" alt="XGBoost" />
+</p>
 
 <details>
 <summary><b>Earlier ML work</b></summary>

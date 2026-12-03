@@ -38,6 +38,11 @@ FEED_REPOS_EXCLUDE = {LOGIN}          # the profile repo itself
 FEED_RELEASES = 4
 FEED_COMMITS = 5
 
+# Repos whose docs/lessons/NNNN-*.md files feed the "lessons" section, and how
+# many of each repo's newest lessons to show.
+LESSON_REPOS = {"Agora": 2, "Serendipity-Epiphany": 1, "Agent-System-Design": 1, "ThermoForge": 1}
+LESSON_LABEL = {"Agent-System-Design": "Agent Kernel", "Serendipity-Epiphany": "Serendipity-Epiphany"}
+
 # --------------------------------------------------------------------------
 # Look
 # --------------------------------------------------------------------------
@@ -94,8 +99,50 @@ query($login: String!, $flagship: String!) {
 """
 
 
+def lessons_query() -> str:
+    parts = []
+    for i, repo in enumerate(LESSON_REPOS):
+        parts.append(f'''
+  l{i}: repository(owner: $login, name: "{repo}") {{
+    name isPrivate
+    object(expression: "HEAD:docs/lessons") {{
+      ... on Tree {{ entries {{ name object {{ ... on Blob {{ text }} }} }} }}
+    }}
+  }}''')
+    return QUERY.rstrip().rstrip("}") + "".join(parts) + "\n}\n"
+
+
+LESSON_FILE = re.compile(r"^(\d{4})-(.+)\.md$")
+LESSON_DATE = re.compile(r"(?:\*\*Date\*\*:\s*|^date:\s*)(\d{4}-\d{2}-\d{2})", re.M)
+
+
+def summarize_lessons(data: dict) -> dict:
+    picked, total = [], 0
+    for i, (repo, keep) in enumerate(LESSON_REPOS.items()):
+        node = data.get(f"l{i}") or {}
+        if not node or node.get("isPrivate"):
+            continue
+        entries = ((node.get("object") or {}).get("entries")) or []
+        rows = []
+        for e in entries:
+            m = LESSON_FILE.match(e["name"])
+            if not m:
+                continue
+            text = (e.get("object") or {}).get("text") or ""
+            d = LESSON_DATE.search(text)
+            title = m.group(2).replace("-", " ")
+            rows.append({"repo": repo, "num": m.group(1), "title": title[:1].upper() + title[1:],
+                         "date": d.group(1) if d else "",
+                         "url": f"https://github.com/{LOGIN}/{repo}/blob/HEAD/docs/lessons/{e['name']}"})
+        total += len(rows)
+        rows.sort(key=lambda r: r["num"], reverse=True)
+        picked += rows[:keep]
+    picked.sort(key=lambda r: r["date"] or "0000", reverse=True)
+    return {"lessons": picked, "lessons_total": total}
+
+
 def fetch(token: str) -> dict:
-    body = json.dumps({"query": QUERY,
+    body = json.dumps({"query": lessons_query(),
                        "variables": {"login": LOGIN, "flagship": FLAGSHIP}}).encode()
     req = urllib.request.Request(
         "https://api.github.com/graphql", data=body,
@@ -142,12 +189,13 @@ def summarize(data: dict) -> dict:
         "releases": releases[:FEED_RELEASES],
         "commits": commits[:FEED_COMMITS],
         "today": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
+        **summarize_lessons(data),
     }
 
 
 OFFLINE = {
     "contributions": 0, "public_repos": 0, "flagship_tag": "v0.0.0",
-    "flagship_date": "", "releases": [], "commits": [],
+    "flagship_date": "", "releases": [], "commits": [], "lessons": [], "lessons_total": 0,
     "today": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
 }
 
@@ -294,10 +342,27 @@ def build_feed(s: dict) -> str:
             f"<sub>Auto-updated daily by <code>scripts/gen_agent_card.py</code> · public repos only · last run {s['today']}</sub>")
 
 
-def update_readme(feed: str) -> bool:
+def build_lessons(s: dict) -> str:
+    if not s["lessons"]:
+        return "<sub>no lessons found</sub>"
+    rows = "\n".join(
+        f'| <a href="{l["url"]}"><code>{l["num"]}</code></a> | {md(l["title"])} | '
+        f'{md(LESSON_LABEL.get(l["repo"], l["repo"]))} | <sub>{l["date"][5:] or "—"}</sub> |'
+        for l in s["lessons"])
+    return (f"<sub><b>{s['lessons_total']}</b> lessons across my agent repos, each written down "
+            "when something actually broke, so the same failure is caught next time.</sub>\n\n"
+            "| # | Lesson | Repo | Date |\n|---|---|---|---|\n" + rows)
+
+
+def replace_block(text: str, name: str, content: str) -> str:
+    return re.sub(rf"(<!-- {name}:start -->).*?(<!-- {name}:end -->)",
+                  lambda m: m.group(1) + "\n" + content + "\n" + m.group(2), text, flags=re.S)
+
+
+def update_readme(s: dict) -> bool:
     text = README.read_text(encoding="utf-8")
-    new = re.sub(r"(<!-- feed:start -->).*?(<!-- feed:end -->)",
-                 lambda m: m.group(1) + "\n" + feed + "\n" + m.group(2), text, flags=re.S)
+    new = replace_block(text, "feed", build_feed(s))
+    new = replace_block(new, "lessons", build_lessons(s))
     if new == text:
         return False
     README.write_text(new, encoding="utf-8")
@@ -320,7 +385,7 @@ def main() -> int:
 
     SVG_OUT.parent.mkdir(parents=True, exist_ok=True)
     SVG_OUT.write_text(build_svg(stats), encoding="utf-8")
-    changed = update_readme(build_feed(stats)) if README.exists() else False
+    changed = update_readme(stats) if README.exists() else False
     print(f"wrote {SVG_OUT.relative_to(ROOT)}; README feed {'updated' if changed else 'unchanged'}")
     return 0
 
