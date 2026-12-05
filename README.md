@@ -83,12 +83,12 @@ I build the harness around coding agents: the part that decides what "done" mean
 </td>
 <td valign="top">
 
-<a href="https://github.com/cdexswzaq0110/Agora/commit/2c6744fbb2e1fc869b91b19f11dd7cbb1d1e8c0f"><b>Agora</b></a> 隔離執行：容器弄不壞本機——獨立… <sub>12-02</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/d9d8a6d8ea84a8e0c6b20287c02f2561580029b4"><b>Agora</b></a> 隔離執行（Docker）：實作者的 C… <sub>12-02</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/3a1d218ff14908fb2da38e66d5ba79cb09f435a7"><b>Agora</b></a> README：加上封面圖 <sub>12-02</sub><br/><a href="https://github.com/cdexswzaq0110/Serendipity-Epiphany-Codex/commit/a161a873f3da63214c51178ebc0904ec6841df80"><b>Serendipity-Epiphany-Codex</b></a> SE-Codex 0.4.1：skill 同步到 S… <sub>12-01</sub><br/><a href="https://github.com/cdexswzaq0110/Serendipity-Epiphany/commit/98ba15f4da1f682443d56579849ed1615d04e8f1"><b>Serendipity-Epiphany</b></a> 同步產物：.claude/skills 的 ma… <sub>12-01</sub>
+<a href="https://github.com/cdexswzaq0110/Learning-Rust/commit/4499433f91d9e4e6a0e9125f33b2ed748754aabf"><b>Learning-Rust</b></a> Add modern Rust tutorial with… <sub>12-04</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/2c6744fbb2e1fc869b91b19f11dd7cbb1d1e8c0f"><b>Agora</b></a> 隔離執行：容器弄不壞本機——獨立… <sub>12-02</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/d9d8a6d8ea84a8e0c6b20287c02f2561580029b4"><b>Agora</b></a> 隔離執行（Docker）：實作者的 C… <sub>12-02</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/3a1d218ff14908fb2da38e66d5ba79cb09f435a7"><b>Agora</b></a> README：加上封面圖 <sub>12-02</sub><br/><a href="https://github.com/cdexswzaq0110/Serendipity-Epiphany-Codex/commit/a161a873f3da63214c51178ebc0904ec6841df80"><b>Serendipity-Epiphany-Codex</b></a> SE-Codex 0.4.1：skill 同步到 S… <sub>12-01</sub>
 
 </td>
 </tr>
 </table>
-<sub>Auto-updated daily by <code>scripts/gen_agent_card.py</code> · public repos only · last run 2026-12-04</sub>
+<sub>Auto-updated daily by <code>scripts/gen_agent_card.py</code> · public repos only · last run 2026-12-05</sub>
 <!-- feed:end -->
 
 #### 🧪 Lessons from the field
