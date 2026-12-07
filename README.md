@@ -83,12 +83,12 @@ I build the harness around coding agents: the part that decides what "done" mean
 </td>
 <td valign="top">
 
-<a href="https://github.com/cdexswzaq0110/Learning-Rust/commit/41ba45ae1d2372c09006ed3bcf5c8478dc2374eb"><b>Learning-Rust</b></a> Add MIT license <sub>12-05</sub><br/><a href="https://github.com/cdexswzaq0110/Learning-Rust/commit/4499433f91d9e4e6a0e9125f33b2ed748754aabf"><b>Learning-Rust</b></a> Add modern Rust tutorial with… <sub>12-04</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/2c6744fbb2e1fc869b91b19f11dd7cbb1d1e8c0f"><b>Agora</b></a> 隔離執行：容器弄不壞本機——獨立… <sub>12-02</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/d9d8a6d8ea84a8e0c6b20287c02f2561580029b4"><b>Agora</b></a> 隔離執行（Docker）：實作者的 C… <sub>12-02</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/3a1d218ff14908fb2da38e66d5ba79cb09f435a7"><b>Agora</b></a> README：加上封面圖 <sub>12-02</sub>
+<a href="https://github.com/cdexswzaq0110/cmu-10414-dlsys-notes-zh-tw/commit/0f7d241c788434a0be430e3bce97c6930bfbec51"><b>cmu-10414-dlsys-notes-zh-tw</b></a> [全書] 新增 CMU 10-414/714 深… <sub>12-06</sub><br/><a href="https://github.com/cdexswzaq0110/cs224n-notes-zh-tw/commit/70d3a0e193fd3f2c54d7b9969caf3f9e5afca98e"><b>cs224n-notes-zh-tw</b></a> [全書] 新增 Stanford CS224N 繁… <sub>12-06</sub><br/><a href="https://github.com/cdexswzaq0110/Learning-Rust/commit/41ba45ae1d2372c09006ed3bcf5c8478dc2374eb"><b>Learning-Rust</b></a> Add MIT license <sub>12-05</sub><br/><a href="https://github.com/cdexswzaq0110/Learning-Rust/commit/4499433f91d9e4e6a0e9125f33b2ed748754aabf"><b>Learning-Rust</b></a> Add modern Rust tutorial with… <sub>12-04</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/2c6744fbb2e1fc869b91b19f11dd7cbb1d1e8c0f"><b>Agora</b></a> 隔離執行：容器弄不壞本機——獨立… <sub>12-02</sub>
 
 </td>
 </tr>
 </table>
-<sub>Auto-updated daily by <code>scripts/gen_agent_card.py</code> · public repos only · last run 2026-12-06</sub>
+<sub>Auto-updated daily by <code>scripts/gen_agent_card.py</code> · public repos only · last run 2026-12-07</sub>
 <!-- feed:end -->
 
 #### 🧪 Lessons from the field
