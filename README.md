@@ -83,23 +83,23 @@ I build the harness around coding agents: the part that decides what "done" mean
 </td>
 <td valign="top">
 
-<a href="https://github.com/cdexswzaq0110/cmu-10414-dlsys-notes-zh-tw/commit/0f7d241c788434a0be430e3bce97c6930bfbec51"><b>cmu-10414-dlsys-notes-zh-tw</b></a> [全書] 新增 CMU 10-414/714 深… <sub>12-06</sub><br/><a href="https://github.com/cdexswzaq0110/cs224n-notes-zh-tw/commit/70d3a0e193fd3f2c54d7b9969caf3f9e5afca98e"><b>cs224n-notes-zh-tw</b></a> [全書] 新增 Stanford CS224N 繁… <sub>12-06</sub><br/><a href="https://github.com/cdexswzaq0110/Learning-Rust/commit/41ba45ae1d2372c09006ed3bcf5c8478dc2374eb"><b>Learning-Rust</b></a> Add MIT license <sub>12-05</sub><br/><a href="https://github.com/cdexswzaq0110/Learning-Rust/commit/4499433f91d9e4e6a0e9125f33b2ed748754aabf"><b>Learning-Rust</b></a> Add modern Rust tutorial with… <sub>12-04</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/2c6744fbb2e1fc869b91b19f11dd7cbb1d1e8c0f"><b>Agora</b></a> 隔離執行：容器弄不壞本機——獨立… <sub>12-02</sub>
+<a href="https://github.com/cdexswzaq0110/Agora/commit/d6e6c95920e144ea589cba1eda6bc611387a01eb"><b>Agora</b></a> 稍後看：支援 Facebook／Instagr… <sub>12-07</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/43d890a71aab680fe13eb1dca60969379ea195f5"><b>Agora</b></a> grill-me：補上 Claude 當分析師… <sub>12-07</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/29859c96ae92597e1c6128390160c8cf02411500"><b>Agora</b></a> 備忘錄：便利貼牆，大類底下有項… <sub>12-07</sub><br/><a href="https://github.com/cdexswzaq0110/cmu-10414-dlsys-notes/commit/d5473eda0834e9afabbd967ec7f14ffbe46996f2"><b>cmu-10414-dlsys-notes</b></a> [全書] 修正公式文字中的底線 <sub>12-07</sub><br/><a href="https://github.com/cdexswzaq0110/cmu-10414-dlsys-notes/commit/8a5ee0dc182409aefef48bc42dc9916109a28112"><b>cmu-10414-dlsys-notes</b></a> [全書] 修正 GitHub 上無法正確… <sub>12-07</sub>
 
 </td>
 </tr>
 </table>
-<sub>Auto-updated daily by <code>scripts/gen_agent_card.py</code> · public repos only · last run 2026-12-07</sub>
+<sub>Auto-updated daily by <code>scripts/gen_agent_card.py</code> · public repos only · last run 2026-12-08</sub>
 <!-- feed:end -->
 
 #### 🧪 Lessons from the field
 
 <!-- lessons:start -->
-<sub><b>52</b> lessons across my agent repos, each written down when something actually broke, so the same failure is caught next time.</sub>
+<sub><b>53</b> lessons across my agent repos, each written down when something actually broke, so the same failure is caught next time.</sub>
 
 | # | Lesson | Repo | Date |
 |---|---|---|---|
+| <a href="https://github.com/cdexswzaq0110/Agora/blob/HEAD/docs/lessons/0023-revision-prompt-listed-some-headings-and-lost-the-rest.md"><code>0023</code></a> | Revision prompt listed some headings and lost the rest | Agora | <sub>12-07</sub> |
 | <a href="https://github.com/cdexswzaq0110/Agora/blob/HEAD/docs/lessons/0022-skill-named-a-reference-the-model-could-not-read.md"><code>0022</code></a> | Skill named a reference the model could not read | Agora | <sub>12-02</sub> |
-| <a href="https://github.com/cdexswzaq0110/Agora/blob/HEAD/docs/lessons/0021-review-parser-rejected-two-real-answers.md"><code>0021</code></a> | Review parser rejected two real answers | Agora | <sub>12-02</sub> |
 | <a href="https://github.com/cdexswzaq0110/Serendipity-Epiphany/blob/HEAD/docs/lessons/0019-one-working-example-is-not-an-evaluation.md"><code>0019</code></a> | One working example is not an evaluation | Serendipity-Epiphany | <sub>11-30</sub> |
 | <a href="https://github.com/cdexswzaq0110/ThermoForge/blob/HEAD/docs/lessons/0005-a-project-does-not-modify-its-tooling.md"><code>0005</code></a> | A project does not modify its tooling | ThermoForge | <sub>09-07</sub> |
 | <a href="https://github.com/cdexswzaq0110/Agent-System-Design/blob/HEAD/docs/lessons/0006-extension-points-need-failure-paths.md"><code>0006</code></a> | Extension points need failure paths | Agent Kernel | <sub>—</sub> |
