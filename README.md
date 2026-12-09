@@ -83,12 +83,12 @@ I build the harness around coding agents: the part that decides what "done" mean
 </td>
 <td valign="top">
 
-<a href="https://github.com/cdexswzaq0110/Agora/commit/d6e6c95920e144ea589cba1eda6bc611387a01eb"><b>Agora</b></a> 稍後看：支援 Facebook／Instagr… <sub>12-07</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/43d890a71aab680fe13eb1dca60969379ea195f5"><b>Agora</b></a> grill-me：補上 Claude 當分析師… <sub>12-07</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/29859c96ae92597e1c6128390160c8cf02411500"><b>Agora</b></a> 備忘錄：便利貼牆，大類底下有項… <sub>12-07</sub><br/><a href="https://github.com/cdexswzaq0110/cmu-10414-dlsys-notes/commit/d5473eda0834e9afabbd967ec7f14ffbe46996f2"><b>cmu-10414-dlsys-notes</b></a> [全書] 修正公式文字中的底線 <sub>12-07</sub><br/><a href="https://github.com/cdexswzaq0110/cmu-10414-dlsys-notes/commit/8a5ee0dc182409aefef48bc42dc9916109a28112"><b>cmu-10414-dlsys-notes</b></a> [全書] 修正 GitHub 上無法正確… <sub>12-07</sub>
+<a href="https://github.com/cdexswzaq0110/Agora/commit/879d40d6e934800fa0b4c0dba2c23e4c6ceac962"><b>Agora</b></a> 稍後看：沒有 https:// 的網址也… <sub>12-09</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/d6e6c95920e144ea589cba1eda6bc611387a01eb"><b>Agora</b></a> 稍後看：支援 Facebook／Instagr… <sub>12-07</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/43d890a71aab680fe13eb1dca60969379ea195f5"><b>Agora</b></a> grill-me：補上 Claude 當分析師… <sub>12-07</sub><br/><a href="https://github.com/cdexswzaq0110/cmu-10414-dlsys-notes/commit/d5473eda0834e9afabbd967ec7f14ffbe46996f2"><b>cmu-10414-dlsys-notes</b></a> [全書] 修正公式文字中的底線 <sub>12-07</sub><br/><a href="https://github.com/cdexswzaq0110/cmu-10414-dlsys-notes/commit/8a5ee0dc182409aefef48bc42dc9916109a28112"><b>cmu-10414-dlsys-notes</b></a> [全書] 修正 GitHub 上無法正確… <sub>12-07</sub>
 
 </td>
 </tr>
 </table>
-<sub>Auto-updated daily by <code>scripts/gen_agent_card.py</code> · public repos only · last run 2026-12-08</sub>
+<sub>Auto-updated daily by <code>scripts/gen_agent_card.py</code> · public repos only · last run 2026-12-09</sub>
 <!-- feed:end -->
 
 #### 🧪 Lessons from the field
