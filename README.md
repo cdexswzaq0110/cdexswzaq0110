@@ -83,12 +83,12 @@ I build the harness around coding agents: the part that decides what "done" mean
 </td>
 <td valign="top">
 
-<a href="https://github.com/cdexswzaq0110/Agora/commit/879d40d6e934800fa0b4c0dba2c23e4c6ceac962"><b>Agora</b></a> 稍後看：沒有 https:// 的網址也… <sub>12-09</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/d6e6c95920e144ea589cba1eda6bc611387a01eb"><b>Agora</b></a> 稍後看：支援 Facebook／Instagr… <sub>12-07</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/43d890a71aab680fe13eb1dca60969379ea195f5"><b>Agora</b></a> grill-me：補上 Claude 當分析師… <sub>12-07</sub><br/><a href="https://github.com/cdexswzaq0110/cmu-10414-dlsys-notes/commit/d5473eda0834e9afabbd967ec7f14ffbe46996f2"><b>cmu-10414-dlsys-notes</b></a> [全書] 修正公式文字中的底線 <sub>12-07</sub><br/><a href="https://github.com/cdexswzaq0110/cmu-10414-dlsys-notes/commit/8a5ee0dc182409aefef48bc42dc9916109a28112"><b>cmu-10414-dlsys-notes</b></a> [全書] 修正 GitHub 上無法正確… <sub>12-07</sub>
+<a href="https://github.com/cdexswzaq0110/Agora/commit/c19694e0c4fc0df4bffbd895a2252f025810c4c2"><b>Agora</b></a> 審查基準加入難題：測試通過但測… <sub>12-10</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/57fbb470b60c02892262df3408530376659929d0"><b>Agora</b></a> 審查基準：加入 Claude 的結果（… <sub>12-10</sub><br/><a href="https://github.com/cdexswzaq0110/cs-400-diagrams/commit/dac7aa130bc3245344835ff8a3968d584282d152"><b>cs-400-diagrams</b></a> README 加上 GitHub Pages 線上… <sub>12-10</sub><br/><a href="https://github.com/cdexswzaq0110/cs-400-diagrams/commit/c9d520f1c75b764b26b186a0e8131c3e841848eb"><b>cs-400-diagrams</b></a> 資工 400 張圖看懂計算機核心觀… <sub>12-10</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/e9339be9c2aa7b11234cebc71977efd3366c1072"><b>Agora</b></a> 植入缺陷的審查基準；解析器接受… <sub>12-09</sub>
 
 </td>
 </tr>
 </table>
-<sub>Auto-updated daily by <code>scripts/gen_agent_card.py</code> · public repos only · last run 2026-12-09</sub>
+<sub>Auto-updated daily by <code>scripts/gen_agent_card.py</code> · public repos only · last run 2026-12-10</sub>
 <!-- feed:end -->
 
 #### 🧪 Lessons from the field
