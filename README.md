@@ -83,12 +83,12 @@ I build the harness around coding agents: the part that decides what "done" mean
 </td>
 <td valign="top">
 
-<a href="https://github.com/cdexswzaq0110/Agora/commit/c19694e0c4fc0df4bffbd895a2252f025810c4c2"><b>Agora</b></a> 審查基準加入難題：測試通過但測… <sub>12-10</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/57fbb470b60c02892262df3408530376659929d0"><b>Agora</b></a> 審查基準：加入 Claude 的結果（… <sub>12-10</sub><br/><a href="https://github.com/cdexswzaq0110/cs-400-diagrams/commit/dac7aa130bc3245344835ff8a3968d584282d152"><b>cs-400-diagrams</b></a> README 加上 GitHub Pages 線上… <sub>12-10</sub><br/><a href="https://github.com/cdexswzaq0110/cs-400-diagrams/commit/c9d520f1c75b764b26b186a0e8131c3e841848eb"><b>cs-400-diagrams</b></a> 資工 400 張圖看懂計算機核心觀… <sub>12-10</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/e9339be9c2aa7b11234cebc71977efd3366c1072"><b>Agora</b></a> 植入缺陷的審查基準；解析器接受… <sub>12-09</sub>
+<a href="https://github.com/cdexswzaq0110/Agora/commit/c2812cfa8ad2a5b75d005308f95ce52e77462e7a"><b>Agora</b></a> GPT 用量顯示錯：Codex 完整讀到… <sub>12-10</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/6b36f18d079d0564e2cd766662b61d8b93c4a9d8"><b>Agora</b></a> 規格審查與回歸驗收：條件要對所… <sub>12-10</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/e486c3b8f68aa765209ba80e58bf79beb0da01c0"><b>Agora</b></a> 找出審查漏判的原因：提示詞讓模… <sub>12-10</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/c19694e0c4fc0df4bffbd895a2252f025810c4c2"><b>Agora</b></a> 審查基準加入難題：測試通過但測… <sub>12-10</sub><br/><a href="https://github.com/cdexswzaq0110/cs-400-diagrams/commit/da3ff8b879052dca89aaea9b0fa60c932039efab"><b>cs-400-diagrams</b></a> 預設淺色背景，加入淺色／深色切… <sub>12-10</sub>
 
 </td>
 </tr>
 </table>
-<sub>Auto-updated daily by <code>scripts/gen_agent_card.py</code> · public repos only · last run 2026-12-10</sub>
+<sub>Auto-updated daily by <code>scripts/gen_agent_card.py</code> · public repos only · last run 2026-12-11</sub>
 <!-- feed:end -->
 
 #### 🧪 Lessons from the field
