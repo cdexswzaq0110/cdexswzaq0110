@@ -78,17 +78,17 @@ I build the harness around coding agents: the part that decides what "done" mean
 <tr>
 <td valign="top">
 
-<a href="https://github.com/cdexswzaq0110/Agora/releases/tag/v0.8.1"><b>Agora</b> v0.8.1</a> <sub>11-29</sub><br/><a href="https://github.com/cdexswzaq0110/VeloGuard/releases/tag/v1.0.0"><b>VeloGuard</b> v1.0.0</a> <sub>08-12</sub>
+<a href="https://github.com/cdexswzaq0110/Agora/releases/tag/v0.11.0"><b>Agora</b> v0.11.0</a> <sub>12-13</sub><br/><a href="https://github.com/cdexswzaq0110/VeloGuard/releases/tag/v1.0.0"><b>VeloGuard</b> v1.0.0</a> <sub>08-12</sub>
 
 </td>
 <td valign="top">
 
-<a href="https://github.com/cdexswzaq0110/cdexswzaq0110.github.io/commit/e61e679a364fd5d7ac253846816514ce278734db"><b>cdexswzaq0110.github.io</b></a> feat: feature LLM agent projec… <sub>12-12</sub><br/><a href="https://github.com/cdexswzaq0110/cdexswzaq0110.github.io/commit/15d01afe43e62e79565b25d3d56e1ed1b4bde988"><b>cdexswzaq0110.github.io</b></a> feat: add AI engineering artic… <sub>12-12</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/c2812cfa8ad2a5b75d005308f95ce52e77462e7a"><b>Agora</b></a> GPT 用量顯示錯：Codex 完整讀到… <sub>12-10</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/6b36f18d079d0564e2cd766662b61d8b93c4a9d8"><b>Agora</b></a> 規格審查與回歸驗收：條件要對所… <sub>12-10</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/e486c3b8f68aa765209ba80e58bf79beb0da01c0"><b>Agora</b></a> 找出審查漏判的原因：提示詞讓模… <sub>12-10</sub>
+<a href="https://github.com/cdexswzaq0110/cdexswzaq0110.github.io/commit/c8ec90e61eb31fb6bdbc2a9300366e3c675ea703"><b>cdexswzaq0110.github.io</b></a> feat: connect author metadata… <sub>12-12</sub><br/><a href="https://github.com/cdexswzaq0110/cdexswzaq0110.github.io/commit/e61e679a364fd5d7ac253846816514ce278734db"><b>cdexswzaq0110.github.io</b></a> feat: feature LLM agent projec… <sub>12-12</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/c2812cfa8ad2a5b75d005308f95ce52e77462e7a"><b>Agora</b></a> GPT 用量顯示錯：Codex 完整讀到… <sub>12-10</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/6b36f18d079d0564e2cd766662b61d8b93c4a9d8"><b>Agora</b></a> 規格審查與回歸驗收：條件要對所… <sub>12-10</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/e486c3b8f68aa765209ba80e58bf79beb0da01c0"><b>Agora</b></a> 找出審查漏判的原因：提示詞讓模… <sub>12-10</sub>
 
 </td>
 </tr>
 </table>
-<sub>Auto-updated daily by <code>scripts/gen_agent_card.py</code> · public repos only · last run 2026-12-12</sub>
+<sub>Auto-updated daily by <code>scripts/gen_agent_card.py</code> · public repos only · last run 2026-12-13</sub>
 <!-- feed:end -->
 
 #### 🧪 Lessons from the field
