@@ -88,7 +88,7 @@ I build the harness around coding agents: the part that decides what "done" mean
 </td>
 </tr>
 </table>
-<sub>Auto-updated daily by <code>scripts/gen_agent_card.py</code> · public repos only · last run 2026-12-13</sub>
+<sub>Auto-updated daily by <code>scripts/gen_agent_card.py</code> · public repos only · last run 2026-12-14</sub>
 <!-- feed:end -->
 
 #### 🧪 Lessons from the field
