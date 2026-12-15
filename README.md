@@ -83,25 +83,25 @@ I build the harness around coding agents: the part that decides what "done" mean
 </td>
 <td valign="top">
 
-<a href="https://github.com/cdexswzaq0110/cdexswzaq0110.github.io/commit/c8ec90e61eb31fb6bdbc2a9300366e3c675ea703"><b>cdexswzaq0110.github.io</b></a> feat: connect author metadata… <sub>12-12</sub><br/><a href="https://github.com/cdexswzaq0110/cdexswzaq0110.github.io/commit/e61e679a364fd5d7ac253846816514ce278734db"><b>cdexswzaq0110.github.io</b></a> feat: feature LLM agent projec… <sub>12-12</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/c2812cfa8ad2a5b75d005308f95ce52e77462e7a"><b>Agora</b></a> GPT 用量顯示錯：Codex 完整讀到… <sub>12-10</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/6b36f18d079d0564e2cd766662b61d8b93c4a9d8"><b>Agora</b></a> 規格審查與回歸驗收：條件要對所… <sub>12-10</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/e486c3b8f68aa765209ba80e58bf79beb0da01c0"><b>Agora</b></a> 找出審查漏判的原因：提示詞讓模… <sub>12-10</sub>
+<a href="https://github.com/cdexswzaq0110/cs-400-diagrams/commit/b535a7b1836c4ac1a5b259bc11f368cfabc44794"><b>cs-400-diagrams</b></a> 修正圖形重疊：流程圖箭頭標籤、… <sub>12-15</sub><br/><a href="https://github.com/cdexswzaq0110/cs-400-diagrams/commit/ad9abf60f8f5a9f9ecd21f9c6ba3ffa89789c40f"><b>cs-400-diagrams</b></a> 圖形：統一線寬與直角、文字至少… <sub>12-15</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/a18594331d70418f811a55e87b09a904bf08de09"><b>Agora</b></a> Revise a blocked draft on its… <sub>12-15</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/ebf02a8ac7b064621d1dff287d6836630e05af4a"><b>Agora</b></a> Calibrate cross-review: quoted… <sub>12-14</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/cc89e28e190910e0d55381d178291b225d90c5df"><b>Agora</b></a> 接上 Karpathy、Agent Skills、G… <sub>12-14</sub>
 
 </td>
 </tr>
 </table>
-<sub>Auto-updated daily by <code>scripts/gen_agent_card.py</code> · public repos only · last run 2026-12-14</sub>
+<sub>Auto-updated daily by <code>scripts/gen_agent_card.py</code> · public repos only · last run 2026-12-15</sub>
 <!-- feed:end -->
 
 #### 🧪 Lessons from the field
 
 <!-- lessons:start -->
-<sub><b>53</b> lessons across my agent repos, each written down when something actually broke, so the same failure is caught next time.</sub>
+<sub><b>59</b> lessons across my agent repos, each written down when something actually broke, so the same failure is caught next time.</sub>
 
 | # | Lesson | Repo | Date |
 |---|---|---|---|
-| <a href="https://github.com/cdexswzaq0110/Agora/blob/HEAD/docs/lessons/0023-revision-prompt-listed-some-headings-and-lost-the-rest.md"><code>0023</code></a> | Revision prompt listed some headings and lost the rest | Agora | <sub>12-07</sub> |
-| <a href="https://github.com/cdexswzaq0110/Agora/blob/HEAD/docs/lessons/0022-skill-named-a-reference-the-model-could-not-read.md"><code>0022</code></a> | Skill named a reference the model could not read | Agora | <sub>12-02</sub> |
 | <a href="https://github.com/cdexswzaq0110/Serendipity-Epiphany/blob/HEAD/docs/lessons/0019-one-working-example-is-not-an-evaluation.md"><code>0019</code></a> | One working example is not an evaluation | Serendipity-Epiphany | <sub>11-30</sub> |
 | <a href="https://github.com/cdexswzaq0110/ThermoForge/blob/HEAD/docs/lessons/0005-a-project-does-not-modify-its-tooling.md"><code>0005</code></a> | A project does not modify its tooling | ThermoForge | <sub>09-07</sub> |
+| <a href="https://github.com/cdexswzaq0110/Agora/blob/HEAD/docs/lessons/0029-revise-on-the-previous-draft.md"><code>0029</code></a> | Revise on the previous draft | Agora | <sub>—</sub> |
+| <a href="https://github.com/cdexswzaq0110/Agora/blob/HEAD/docs/lessons/0028-review-standard-calibration.md"><code>0028</code></a> | Review standard calibration | Agora | <sub>—</sub> |
 | <a href="https://github.com/cdexswzaq0110/Agent-System-Design/blob/HEAD/docs/lessons/0006-extension-points-need-failure-paths.md"><code>0006</code></a> | Extension points need failure paths | Agent Kernel | <sub>—</sub> |
 <!-- lessons:end -->
 
