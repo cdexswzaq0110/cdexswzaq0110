@@ -35,25 +35,29 @@ Repo: cdexswzaq0110/cdexswzaq0110
 
 <p align="center">
   <a href="https://cdexswzaq0110.github.io/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/%E6%A8%BA%E8%A3%95-%E9%BB%83-terryh/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/huayu-huang/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:cdexswzaq0110@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=cdexswzaq0110&label=views&color=db5a86&style=flat-square" alt="Profile views" />
 </p>
 
-I build the harness around coding agents: the part that decides what "done" means and proves it. I came from ML, where I learned not to trust a number I can't trace back to its computation.
+### Hi, I'm TerryH Huang (黃樺裕) — LLM agent engineer in Taipei
+
+I build the harness around coding agents: the part that decides what "done" means and proves it. My work covers multi-agent orchestration, cross-model code review with Claude Code and OpenAI Codex, agent evaluation and tool-call tracing. I came from ML, where I learned not to trust a number I can't trace back to its computation.
 
 **Lately I've been building**
 
-- **[Agora](https://github.com/cdexswzaq0110/Agora)**: Claude Code and Codex working as one team. Cross-model review, sealed acceptance criteria, worktree isolation. Ships as a desktop app, PWA, VS Code extension and MCP server.
+- **[Agora](https://github.com/cdexswzaq0110/Agora)**: an open-source harness that turns Claude Code and Codex CLI into one reviewed software team. 11 roles from PM to DevOps/SRE, one model family writes and the other reviews, every approval is hashed so any stage can be rolled back. A real-model run passed all 11 stages in 24 calls; I also [measured it against a single agent](https://cdexswzaq0110.github.io/notes/2026-12-16-multi-agent-vs-single-agent-coding.html), and the single agent won on speed. Ships as a VS Code extension, desktop app, PWA and MCP server.
 - **[Agent Kernel](https://github.com/cdexswzaq0110/Agent-System-Design)**: an OS-inspired multi-agent runtime covering the agent loop, routing, evals, tracing and guardrails, with 68 offline tests.
 - **[Serendipity-Epiphany](https://github.com/cdexswzaq0110/Serendipity-Epiphany)**: turns lessons from real failures into rules, skills and hooks for Claude Code, with a [Codex edition](https://github.com/cdexswzaq0110/Serendipity-Epiphany-Codex).
 - **[ThermoForge](https://github.com/cdexswzaq0110/ThermoForge)**: a physics-AI surrogate with an LLM copilot that never makes up a number.
+
+**Writing**: [Is a multi-agent coding pipeline better than a single agent?](https://cdexswzaq0110.github.io/notes/2026-12-16-multi-agent-vs-single-agent-coding.html) · [What to ask first after an API timeout](https://cdexswzaq0110.github.io/notes/2026-12-12-what-to-ask-after-an-api-timeout.html) · [All notes](https://cdexswzaq0110.github.io/notes.html)
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/cdexswzaq0110/Agora"><img src="./assets/showcase/agora.webp" width="100%" alt="Agora cover" /></a>
-<p align="center"><b><a href="https://github.com/cdexswzaq0110/Agora">Agora</a></b><br/><sub>Claude Code × Codex development harness</sub></p>
+<p align="center"><b><a href="https://github.com/cdexswzaq0110/Agora">Agora</a></b><br/><sub>Claude Code × Codex harness with cross-model review</sub></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/cdexswzaq0110/ThermoForge"><img src="./assets/showcase/thermoforge.webp" width="100%" alt="ThermoForge: solver vs surrogate vs error" /></a>
