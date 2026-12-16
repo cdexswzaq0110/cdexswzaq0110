@@ -87,25 +87,25 @@ I build the harness around coding agents: the part that decides what "done" mean
 </td>
 <td valign="top">
 
-<a href="https://github.com/cdexswzaq0110/cs-400-diagrams/commit/b535a7b1836c4ac1a5b259bc11f368cfabc44794"><b>cs-400-diagrams</b></a> 修正圖形重疊：流程圖箭頭標籤、… <sub>12-15</sub><br/><a href="https://github.com/cdexswzaq0110/cs-400-diagrams/commit/ad9abf60f8f5a9f9ecd21f9c6ba3ffa89789c40f"><b>cs-400-diagrams</b></a> 圖形：統一線寬與直角、文字至少… <sub>12-15</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/a18594331d70418f811a55e87b09a904bf08de09"><b>Agora</b></a> Revise a blocked draft on its… <sub>12-15</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/ebf02a8ac7b064621d1dff287d6836630e05af4a"><b>Agora</b></a> Calibrate cross-review: quoted… <sub>12-14</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/cc89e28e190910e0d55381d178291b225d90c5df"><b>Agora</b></a> 接上 Karpathy、Agent Skills、G… <sub>12-14</sub>
+<a href="https://github.com/cdexswzaq0110/Agora/commit/f3c1e0e22fff3a4737f65e96b5b472f1f9b9aa5e"><b>Agora</b></a> VS Code extension: English REA… <sub>12-16</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/f8722ac3cf4c1b08ef2eb60ef3e9a009226c5d36"><b>Agora</b></a> Docs: English README, architec… <sub>12-16</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/a3416878347ff06707dabaebafbe69da1c0cdfe4"><b>Agora</b></a> Lesson 0030: single-agent base… <sub>12-16</sub><br/><a href="https://github.com/cdexswzaq0110/cdexswzaq0110.github.io/commit/85f0a793bfccae821321bd1dcc4dd43642eb138d"><b>cdexswzaq0110.github.io</b></a> SEO/GEO: English-first notes,… <sub>12-16</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/a18594331d70418f811a55e87b09a904bf08de09"><b>Agora</b></a> Revise a blocked draft on its… <sub>12-15</sub>
 
 </td>
 </tr>
 </table>
-<sub>Auto-updated daily by <code>scripts/gen_agent_card.py</code> · public repos only · last run 2026-12-15</sub>
+<sub>Auto-updated daily by <code>scripts/gen_agent_card.py</code> · public repos only · last run 2026-12-16</sub>
 <!-- feed:end -->
 
 #### 🧪 Lessons from the field
 
 <!-- lessons:start -->
-<sub><b>59</b> lessons across my agent repos, each written down when something actually broke, so the same failure is caught next time.</sub>
+<sub><b>60</b> lessons across my agent repos, each written down when something actually broke, so the same failure is caught next time.</sub>
 
 | # | Lesson | Repo | Date |
 |---|---|---|---|
 | <a href="https://github.com/cdexswzaq0110/Serendipity-Epiphany/blob/HEAD/docs/lessons/0019-one-working-example-is-not-an-evaluation.md"><code>0019</code></a> | One working example is not an evaluation | Serendipity-Epiphany | <sub>11-30</sub> |
 | <a href="https://github.com/cdexswzaq0110/ThermoForge/blob/HEAD/docs/lessons/0005-a-project-does-not-modify-its-tooling.md"><code>0005</code></a> | A project does not modify its tooling | ThermoForge | <sub>09-07</sub> |
+| <a href="https://github.com/cdexswzaq0110/Agora/blob/HEAD/docs/lessons/0030-single-agent-baseline.md"><code>0030</code></a> | Single agent baseline | Agora | <sub>—</sub> |
 | <a href="https://github.com/cdexswzaq0110/Agora/blob/HEAD/docs/lessons/0029-revise-on-the-previous-draft.md"><code>0029</code></a> | Revise on the previous draft | Agora | <sub>—</sub> |
-| <a href="https://github.com/cdexswzaq0110/Agora/blob/HEAD/docs/lessons/0028-review-standard-calibration.md"><code>0028</code></a> | Review standard calibration | Agora | <sub>—</sub> |
 | <a href="https://github.com/cdexswzaq0110/Agent-System-Design/blob/HEAD/docs/lessons/0006-extension-points-need-failure-paths.md"><code>0006</code></a> | Extension points need failure paths | Agent Kernel | <sub>—</sub> |
 <!-- lessons:end -->
 
