@@ -87,25 +87,25 @@ I build the harness around coding agents: the part that decides what "done" mean
 </td>
 <td valign="top">
 
-<a href="https://github.com/cdexswzaq0110/Agora/commit/f3c1e0e22fff3a4737f65e96b5b472f1f9b9aa5e"><b>Agora</b></a> VS Code extension: English REA… <sub>12-16</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/f8722ac3cf4c1b08ef2eb60ef3e9a009226c5d36"><b>Agora</b></a> Docs: English README, architec… <sub>12-16</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/a3416878347ff06707dabaebafbe69da1c0cdfe4"><b>Agora</b></a> Lesson 0030: single-agent base… <sub>12-16</sub><br/><a href="https://github.com/cdexswzaq0110/cdexswzaq0110.github.io/commit/85f0a793bfccae821321bd1dcc4dd43642eb138d"><b>cdexswzaq0110.github.io</b></a> SEO/GEO: English-first notes,… <sub>12-16</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/a18594331d70418f811a55e87b09a904bf08de09"><b>Agora</b></a> Revise a blocked draft on its… <sub>12-15</sub>
+<a href="https://github.com/cdexswzaq0110/Agora/commit/0a319edf338bcf2cde516826e5061fac536dad0a"><b>Agora</b></a> Lesson 0032: BrandRadar with G… <sub>12-18</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/f761f913d773b49e919e133ed7f5ba31841d6c22"><b>Agora</b></a> Verify in the container withou… <sub>12-18</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/b9da8542e6006b48946e992a0ceaaafb5bee8285"><b>Agora</b></a> Lesson 0031: BrandRadar run fr… <sub>12-18</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/3658ea21a31e4f4d65ed7bc706dcbbeb942da7e6"><b>Agora</b></a> Fix three problems the BrandRa… <sub>12-18</sub><br/><a href="https://github.com/cdexswzaq0110/cdexswzaq0110.github.io/commit/85f0a793bfccae821321bd1dcc4dd43642eb138d"><b>cdexswzaq0110.github.io</b></a> SEO/GEO: English-first notes,… <sub>12-16</sub>
 
 </td>
 </tr>
 </table>
-<sub>Auto-updated daily by <code>scripts/gen_agent_card.py</code> · public repos only · last run 2026-12-18</sub>
+<sub>Auto-updated daily by <code>scripts/gen_agent_card.py</code> · public repos only · last run 2026-12-19</sub>
 <!-- feed:end -->
 
 #### 🧪 Lessons from the field
 
 <!-- lessons:start -->
-<sub><b>60</b> lessons across my agent repos, each written down when something actually broke, so the same failure is caught next time.</sub>
+<sub><b>62</b> lessons across my agent repos, each written down when something actually broke, so the same failure is caught next time.</sub>
 
 | # | Lesson | Repo | Date |
 |---|---|---|---|
 | <a href="https://github.com/cdexswzaq0110/Serendipity-Epiphany/blob/HEAD/docs/lessons/0019-one-working-example-is-not-an-evaluation.md"><code>0019</code></a> | One working example is not an evaluation | Serendipity-Epiphany | <sub>11-30</sub> |
 | <a href="https://github.com/cdexswzaq0110/ThermoForge/blob/HEAD/docs/lessons/0005-a-project-does-not-modify-its-tooling.md"><code>0005</code></a> | A project does not modify its tooling | ThermoForge | <sub>09-07</sub> |
-| <a href="https://github.com/cdexswzaq0110/Agora/blob/HEAD/docs/lessons/0030-single-agent-baseline.md"><code>0030</code></a> | Single agent baseline | Agora | <sub>—</sub> |
-| <a href="https://github.com/cdexswzaq0110/Agora/blob/HEAD/docs/lessons/0029-revise-on-the-previous-draft.md"><code>0029</code></a> | Revise on the previous draft | Agora | <sub>—</sub> |
+| <a href="https://github.com/cdexswzaq0110/Agora/blob/HEAD/docs/lessons/0032-gpt-lead-and-login-shell.md"><code>0032</code></a> | Gpt lead and login shell | Agora | <sub>—</sub> |
+| <a href="https://github.com/cdexswzaq0110/Agora/blob/HEAD/docs/lessons/0031-brandradar-vscode-run.md"><code>0031</code></a> | Brandradar vscode run | Agora | <sub>—</sub> |
 | <a href="https://github.com/cdexswzaq0110/Agent-System-Design/blob/HEAD/docs/lessons/0006-extension-points-need-failure-paths.md"><code>0006</code></a> | Extension points need failure paths | Agent Kernel | <sub>—</sub> |
 <!-- lessons:end -->
 
