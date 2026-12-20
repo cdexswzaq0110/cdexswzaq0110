@@ -87,12 +87,12 @@ I build the harness around coding agents: the part that decides what "done" mean
 </td>
 <td valign="top">
 
-<a href="https://github.com/cdexswzaq0110/Agora/commit/0a319edf338bcf2cde516826e5061fac536dad0a"><b>Agora</b></a> Lesson 0032: BrandRadar with G… <sub>12-18</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/f761f913d773b49e919e133ed7f5ba31841d6c22"><b>Agora</b></a> Verify in the container withou… <sub>12-18</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/b9da8542e6006b48946e992a0ceaaafb5bee8285"><b>Agora</b></a> Lesson 0031: BrandRadar run fr… <sub>12-18</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/3658ea21a31e4f4d65ed7bc706dcbbeb942da7e6"><b>Agora</b></a> Fix three problems the BrandRa… <sub>12-18</sub><br/><a href="https://github.com/cdexswzaq0110/cdexswzaq0110.github.io/commit/85f0a793bfccae821321bd1dcc4dd43642eb138d"><b>cdexswzaq0110.github.io</b></a> SEO/GEO: English-first notes,… <sub>12-16</sub>
+<a href="https://github.com/cdexswzaq0110/Agora/commit/5f9cc9eb1825ae3fdb2ed9deebab639be2ae1f23"><b>Agora</b></a> docs: document the Team Workbe… <sub>12-19</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/e567287389ef1a5e4fa16ed3222ae1167307a916"><b>Agora</b></a> feat: ship interruptible VS Co… <sub>12-19</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/0a319edf338bcf2cde516826e5061fac536dad0a"><b>Agora</b></a> Lesson 0032: BrandRadar with G… <sub>12-18</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/f761f913d773b49e919e133ed7f5ba31841d6c22"><b>Agora</b></a> Verify in the container withou… <sub>12-18</sub><br/><a href="https://github.com/cdexswzaq0110/cdexswzaq0110.github.io/commit/85f0a793bfccae821321bd1dcc4dd43642eb138d"><b>cdexswzaq0110.github.io</b></a> SEO/GEO: English-first notes,… <sub>12-16</sub>
 
 </td>
 </tr>
 </table>
-<sub>Auto-updated daily by <code>scripts/gen_agent_card.py</code> · public repos only · last run 2026-12-19</sub>
+<sub>Auto-updated daily by <code>scripts/gen_agent_card.py</code> · public repos only · last run 2026-12-20</sub>
 <!-- feed:end -->
 
 #### 🧪 Lessons from the field
