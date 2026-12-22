@@ -49,32 +49,11 @@ I build the harness around coding agents: the part that decides what "done" mean
 - **[Agora](https://github.com/cdexswzaq0110/Agora)**: an open-source harness that turns Claude Code and Codex CLI into one reviewed software team. 11 roles from PM to DevOps/SRE, one model family writes and the other reviews, every approval is hashed so any stage can be rolled back. A real-model run passed all 11 stages in 24 calls; I also [measured it against a single agent](https://cdexswzaq0110.github.io/notes/2026-12-16-multi-agent-vs-single-agent-coding.html), and the single agent won on speed. Ships as a VS Code extension, desktop app, PWA and MCP server.
 - **[Agent Kernel](https://github.com/cdexswzaq0110/Agent-System-Design)**: an OS-inspired multi-agent runtime covering the agent loop, routing, evals, tracing and guardrails, with 68 offline tests.
 - **[Serendipity-Epiphany](https://github.com/cdexswzaq0110/Serendipity-Epiphany)**: turns lessons from real failures into rules, skills and hooks for Claude Code, with a [Codex edition](https://github.com/cdexswzaq0110/Serendipity-Epiphany-Codex).
-- **[ThermoForge](https://github.com/cdexswzaq0110/ThermoForge)**: a physics-AI surrogate with an LLM copilot that never makes up a number.
 
 **Writing**: [Is a multi-agent coding pipeline better than a single agent?](https://cdexswzaq0110.github.io/notes/2026-12-16-multi-agent-vs-single-agent-coding.html) · [What to ask first after an API timeout](https://cdexswzaq0110.github.io/notes/2026-12-12-what-to-ask-after-an-api-timeout.html) · [All notes](https://cdexswzaq0110.github.io/notes.html)
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/cdexswzaq0110/Agora"><img src="./assets/showcase/agora.webp" width="100%" alt="Agora cover" /></a>
+<p align="center"><a href="https://github.com/cdexswzaq0110/Agora"><img src="./assets/showcase/agora.webp" width="60%" alt="Agora cover" /></a></p>
 <p align="center"><b><a href="https://github.com/cdexswzaq0110/Agora">Agora</a></b><br/><sub>Claude Code × Codex harness with cross-model review</sub></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/cdexswzaq0110/ThermoForge"><img src="./assets/showcase/thermoforge.webp" width="100%" alt="ThermoForge: solver vs surrogate vs error" /></a>
-<p align="center"><b><a href="https://github.com/cdexswzaq0110/ThermoForge">ThermoForge</a></b><br/><sub>Physics-AI surrogate + LLM design copilot</sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/cdexswzaq0110/VeloGuard"><img src="./assets/showcase/veloguard.webp" width="100%" alt="VeloGuard network command dashboard" /></a>
-<p align="center"><b><a href="https://github.com/cdexswzaq0110/VeloGuard">VeloGuard</a></b><br/><sub>Uncertainty-aware forecasting → rebalancing decisions</sub></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/cdexswzaq0110/Ordostack"><img src="./assets/showcase/ordostack.webp" width="100%" alt="OrdoStack daily planning dashboard" /></a>
-<p align="center"><b><a href="https://github.com/cdexswzaq0110/Ordostack">OrdoStack</a></b><br/><sub>Scheduling algorithms + ML duration prediction</sub></p>
-</td>
-</tr>
-</table>
 
 <!-- feed:start -->
 <table>
@@ -82,7 +61,7 @@ I build the harness around coding agents: the part that decides what "done" mean
 <tr>
 <td valign="top">
 
-<a href="https://github.com/cdexswzaq0110/Agora/releases/tag/v0.11.0"><b>Agora</b> v0.11.0</a> <sub>12-13</sub><br/><a href="https://github.com/cdexswzaq0110/VeloGuard/releases/tag/v1.0.0"><b>VeloGuard</b> v1.0.0</a> <sub>08-12</sub>
+<a href="https://github.com/cdexswzaq0110/Agora/releases/tag/v0.11.0"><b>Agora</b> v0.11.0</a> <sub>12-13</sub>
 
 </td>
 <td valign="top">
@@ -98,12 +77,11 @@ I build the harness around coding agents: the part that decides what "done" mean
 #### 🧪 Lessons from the field
 
 <!-- lessons:start -->
-<sub><b>62</b> lessons across my agent repos, each written down when something actually broke, so the same failure is caught next time.</sub>
+<sub><b>57</b> lessons across my agent repos, each written down when something actually broke, so the same failure is caught next time.</sub>
 
 | # | Lesson | Repo | Date |
 |---|---|---|---|
 | <a href="https://github.com/cdexswzaq0110/Serendipity-Epiphany/blob/HEAD/docs/lessons/0019-one-working-example-is-not-an-evaluation.md"><code>0019</code></a> | One working example is not an evaluation | Serendipity-Epiphany | <sub>11-30</sub> |
-| <a href="https://github.com/cdexswzaq0110/ThermoForge/blob/HEAD/docs/lessons/0005-a-project-does-not-modify-its-tooling.md"><code>0005</code></a> | A project does not modify its tooling | ThermoForge | <sub>09-07</sub> |
 | <a href="https://github.com/cdexswzaq0110/Agora/blob/HEAD/docs/lessons/0032-gpt-lead-and-login-shell.md"><code>0032</code></a> | Gpt lead and login shell | Agora | <sub>—</sub> |
 | <a href="https://github.com/cdexswzaq0110/Agora/blob/HEAD/docs/lessons/0031-brandradar-vscode-run.md"><code>0031</code></a> | Brandradar vscode run | Agora | <sub>—</sub> |
 | <a href="https://github.com/cdexswzaq0110/Agent-System-Design/blob/HEAD/docs/lessons/0006-extension-points-need-failure-paths.md"><code>0006</code></a> | Extension points need failure paths | Agent Kernel | <sub>—</sub> |
@@ -130,7 +108,7 @@ I build the harness around coding agents: the part that decides what "done" mean
 
 <br/>
 
-[SignalWeave](https://github.com/cdexswzaq0110/SignalWeave) (recommender with 31 self-checks) · [Skin-Lesion-Vision](https://github.com/cdexswzaq0110/Skin-Lesion-Vision) (frozen-holdout evaluation, explainability) · [VeloGuard](https://github.com/cdexswzaq0110/VeloGuard) (forecasting → rebalancing decisions) · [OrdoStack](https://github.com/cdexswzaq0110/Ordostack) (scheduling + ML duration prediction) · [House Prices](https://github.com/cdexswzaq0110/House-Prices-Advanced-Regression-Techniques) · [Titanic Control Tower](https://github.com/cdexswzaq0110/Titanic-ML-Control-Tower) · [DSA in C++](https://github.com/cdexswzaq0110/Data-Structures-Algorithms)
+[SignalWeave](https://github.com/cdexswzaq0110/SignalWeave) (recommender with 31 self-checks) · [House Prices](https://github.com/cdexswzaq0110/House-Prices-Advanced-Regression-Techniques) · [Titanic Control Tower](https://github.com/cdexswzaq0110/Titanic-ML-Control-Tower) · [DSA in C++](https://github.com/cdexswzaq0110/Data-Structures-Algorithms)
 
 <p align="center"><img src="https://leetcard.jacoblin.cool/cdexswzaq0110?theme=dark&font=Karma&ext=contest" alt="LeetCode stats" /></p>
 

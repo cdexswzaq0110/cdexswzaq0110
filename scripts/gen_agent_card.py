@@ -40,7 +40,7 @@ FEED_COMMITS = 5
 
 # Repos whose docs/lessons/NNNN-*.md files feed the "lessons" section, and how
 # many of each repo's newest lessons to show.
-LESSON_REPOS = {"Agora": 2, "Serendipity-Epiphany": 1, "Agent-System-Design": 1, "ThermoForge": 1}
+LESSON_REPOS = {"Agora": 2, "Serendipity-Epiphany": 1, "Agent-System-Design": 1}
 LESSON_LABEL = {"Agent-System-Design": "Agent Kernel", "Serendipity-Epiphany": "Serendipity-Epiphany"}
 
 # --------------------------------------------------------------------------
@@ -228,7 +228,7 @@ def session(s: dict) -> list:
         ("out", [(2, "6", DIM), (5, "apply", BLUE), (16, "you", YELLOW), (31, "secret scan → your repo", TEXT)]),
         ("gap",),
         ("cmd", "ls ~/agents", ""),
-        ("out", [(2, "Agora/  Agent-Kernel/  Serendipity-Epiphany/  ThermoForge/", BLUE)]),
+        ("out", [(2, "Agora/  Agent-Kernel/  Serendipity-Epiphany/", BLUE)]),
         ("gap",),
         ("cmd", "gh stats --live", f"# updated {s['today']}"),
         ("out", [(2, f"{s['contributions']:,}", GREEN), (None, " contributions / 1y  ·  ", DIM),
