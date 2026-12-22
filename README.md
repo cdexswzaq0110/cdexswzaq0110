@@ -87,12 +87,12 @@ I build the harness around coding agents: the part that decides what "done" mean
 </td>
 <td valign="top">
 
-<a href="https://github.com/cdexswzaq0110/cdexswzaq0110.github.io/commit/96a59ad3fef9477d977e8d911eea4d26a4c38e15"><b>cdexswzaq0110.github.io</b></a> feat: expand About, explain k-… <sub>12-20</sub><br/><a href="https://github.com/cdexswzaq0110/cdexswzaq0110.github.io/commit/4ae11f0d0ad7a348588c437c1922ef45f803cc89"><b>cdexswzaq0110.github.io</b></a> feat: refresh bilingual portfo… <sub>12-20</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/5f9cc9eb1825ae3fdb2ed9deebab639be2ae1f23"><b>Agora</b></a> docs: document the Team Workbe… <sub>12-19</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/e567287389ef1a5e4fa16ed3222ae1167307a916"><b>Agora</b></a> feat: ship interruptible VS Co… <sub>12-19</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/0a319edf338bcf2cde516826e5061fac536dad0a"><b>Agora</b></a> Lesson 0032: BrandRadar with G… <sub>12-18</sub>
+<a href="https://github.com/cdexswzaq0110/cdexswzaq0110.github.io/commit/1d8be721b58b6f4f044dccaf5ede0af39c8f52b1"><b>cdexswzaq0110.github.io</b></a> docs: rewrite the software ind… <sub>12-21</sub><br/><a href="https://github.com/cdexswzaq0110/cdexswzaq0110.github.io/commit/96a59ad3fef9477d977e8d911eea4d26a4c38e15"><b>cdexswzaq0110.github.io</b></a> feat: expand About, explain k-… <sub>12-20</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/5f9cc9eb1825ae3fdb2ed9deebab639be2ae1f23"><b>Agora</b></a> docs: document the Team Workbe… <sub>12-19</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/e567287389ef1a5e4fa16ed3222ae1167307a916"><b>Agora</b></a> feat: ship interruptible VS Co… <sub>12-19</sub><br/><a href="https://github.com/cdexswzaq0110/Agora/commit/0a319edf338bcf2cde516826e5061fac536dad0a"><b>Agora</b></a> Lesson 0032: BrandRadar with G… <sub>12-18</sub>
 
 </td>
 </tr>
 </table>
-<sub>Auto-updated daily by <code>scripts/gen_agent_card.py</code> · public repos only · last run 2026-12-21</sub>
+<sub>Auto-updated daily by <code>scripts/gen_agent_card.py</code> · public repos only · last run 2026-12-22</sub>
 <!-- feed:end -->
 
 #### 🧪 Lessons from the field
