@@ -1,6 +1,6 @@
-name: Build agent card + feed
+name: Build profile card
 
-# Rebuilds assets/agent-card.svg and the README feed once a day, on demand,
+# Rebuilds assets/agent-card.svg once a day, on demand,
 # and whenever the generator changes. Commits made with GITHUB_TOKEN never
 # trigger other workflows, so this cannot loop.
 
@@ -32,7 +32,7 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Generate card and feed
+      - name: Generate card
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/gen_agent_card.py
@@ -52,12 +52,12 @@ jobs:
 
       - name: Commit
         run: |
-          if [ -z "$(git status --porcelain assets/agent-card.svg README.md)" ]; then
+          if [ -z "$(git status --porcelain assets/agent-card.svg)" ]; then
             echo "Nothing changed."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/agent-card.svg README.md
-          git commit -m "chore: refresh agent card and feed [skip ci]"
+          git add assets/agent-card.svg
+          git commit -m "chore: refresh profile card [skip ci]"
           git push
