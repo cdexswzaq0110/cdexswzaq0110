@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Generate ``assets/agent-card.svg``, the terminal card in ``README.md``.
 
-The card is a terminal window that "types" a short session: who I am, the
-House Prices result, the C++ algorithm topics, and a live stats line pulled
-from the GitHub GraphQL API. Like ``gen_terryh_snake.py`` it is a single
+The card is a terminal window that "types" a short session: who I am, what the
+capstone is built with, my course labs, and a live stats line pulled from the
+GitHub GraphQL API. Like ``gen_terryh_snake.py`` it is a single
 self-contained SVG animated with pure CSS keyframes (no JavaScript, no SMIL),
 so it renders when GitHub embeds it with ``<img src="...svg">``.
 
@@ -110,20 +110,17 @@ def session(s: dict) -> list:
         ("out", [(2, "TerryH ", PINK), (None, "(Huang Hua-yu) · ", DIM),
                  (None, "Machine Learning Engineer", TEXT)]),
         ("gap",),
-        ("cmd", "cat focus.txt", ""),
-        ("out", [(2, "Train the model. Then check ", TEXT), (None, "how the score was computed", YELLOW),
-                 (None, ".", TEXT)]),
+        ("cmd", "cat wisdom-vision/stack.txt", "# capstone, six people, 2024"),
+        ("out", [(2, "obstacle alert", BLUE), (20, "HC-SR04 ", GREEN), (None, "→ ", DIM), (None, "ESP8266 ", GREEN),
+                 (None, "→ ", DIM), (None, "HTTP over Wi-Fi ", GREEN), (None, "→ ", DIM), (None, "Android", GREEN)]),
+        ("out", [(2, "positioning", BLUE), (20, "29 markers ", GREEN), (None, "→ ", DIM), (None, "YOLOv8n ", GREEN),
+                 (None, "→ ", DIM), (None, "coordinates", GREEN)]),
+        ("out", [(2, "2026 rebuild", BLUE), (20, "FastAPI ", GREEN), (None, "+ ", DIM), (None, "YOLO11n ", GREEN),
+                 (None, "+ ", DIM), (None, "WebSocket map", GREEN), (None, "  with AI", DIM)]),
         ("gap",),
-        ("cmd", "cat house-prices/result.txt", "# Kaggle, 2026-08-03"),
-        ("out", [(2, "validation", BLUE), (18, "5 folds × 2 repeats, preprocessing fitted per fold", TEXT)]),
-        ("out", [(2, "blend", BLUE), (18, "Lasso ", TEXT), (None, "0.55", GREEN), (None, " + XGBoost ", TEXT),
-                 (None, "0.36", GREEN), (None, " + Huber GBR ", TEXT), (None, "0.09", GREEN)]),
-        ("out", [(2, "OOF RMSE", BLUE), (18, "0.1058", GREEN)]),
-        ("out", [(2, "public score", BLUE), (18, "0.11675", GREEN), (None, "  ·  rank ", DIM),
-                 (None, "90 / 4,023", PINK)]),
-        ("gap",),
-        ("cmd", "ls ~/algorithms", "# C++17"),
-        ("out", [(2, "sorting/  trees/  graphs/  shortest-path/  dp/  strings/", BLUE)]),
+        ("cmd", "ls ~/labs", "# coursework"),
+        ("out", [(2, "classifiers/  feature-selection/  pca-lda/  adaboost/", BLUE)]),
+        ("out", [(2, "imdb-sentiment/  keras-l2-dropout/", BLUE)]),
         ("gap",),
         ("cmd", "gh stats --live", f"# updated {s['today']}"),
         ("out", [(2, f"{s['contributions']:,}", GREEN), (None, " contributions / 1y  ·  ", DIM),
@@ -193,7 +190,7 @@ def build_svg(s: dict) -> str:
     @media (prefers-reduced-motion:reduce){{.l{{opacity:1;animation:none!important}}.ty{{display:none}}.cur{{animation:none}}}}
     """
     title = f"{LOGIN} — ~/ml"
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{height}" viewBox="0 0 {W} {height}" role="img" aria-label="Terminal card: TerryH, Machine Learning Engineer. House Prices result, C++ algorithm topics and live GitHub stats.">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{height}" viewBox="0 0 {W} {height}" role="img" aria-label="Terminal card: TerryH, Machine Learning Engineer. What the capstone is built with, course labs and live GitHub stats.">
 <style>{style}</style>
 <rect x="0.5" y="0.5" width="{W - 1}" height="{height - 1}" rx="10" fill="{BG}" stroke="{BORDER}"/>
 <path d="M0.5 10.5a10 10 0 0 1 10-10h{W - 21}a10 10 0 0 1 10 10v24h-{W - 1}z" fill="{BAR}"/>
