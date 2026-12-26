@@ -28,7 +28,7 @@ Repo: cdexswzaq0110/cdexswzaq0110
 </p>
 
 <p align="center">
-  <a href="https://cdexswzaq0110.github.io/wisdom-vision.html">
+  <a href="https://cdexswzaq0110.github.io/">
     <img src="./assets/agent-card.svg" width="100%" alt="Terminal card: TerryH, Machine Learning Engineer. What the Wisdom Vision capstone is built with, machine learning projects and live GitHub stats." />
   </a>
 </p>
