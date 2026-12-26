@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="388" viewBox="0 0 860 388" role="img" aria-label="Terminal card: TerryH, Machine Learning Engineer. What the capstone is built with, course labs and live GitHub stats.">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="388" viewBox="0 0 860 388" role="img" aria-label="Terminal card: TerryH, Machine Learning Engineer. What the capstone is built with, machine learning projects and live GitHub stats.">
 <style>
-    text{font-family:'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;font-size:14px;white-space:pre}
+    text{font-family:Consolas,'JetBrains Mono','SFMono-Regular','Liberation Mono',Menlo,monospace;font-size:14px;white-space:pre}
     .l{opacity:0;animation:in .01s linear forwards}
     @keyframes in{to{opacity:1}}
     .ty{transform-box:fill-box;transform-origin:100% 50%}
@@ -21,12 +21,12 @@
 <g class="l" style="animation-delay:2.70s"><text x="44.8" y="148"><tspan fill="#58a6ff">obstacle alert</tspan></text><text x="196.0" y="148"><tspan fill="#3fb950">HC-SR04 </tspan><tspan fill="#8b949e">→ </tspan><tspan fill="#3fb950">ESP8266 </tspan><tspan fill="#8b949e">→ </tspan><tspan fill="#3fb950">HTTP over Wi-Fi </tspan><tspan fill="#8b949e">→ </tspan><tspan fill="#3fb950">Android</tspan></text></g>
 <g class="l" style="animation-delay:2.81s"><text x="44.8" y="169"><tspan fill="#58a6ff">positioning</tspan></text><text x="196.0" y="169"><tspan fill="#3fb950">29 markers </tspan><tspan fill="#8b949e">→ </tspan><tspan fill="#3fb950">YOLOv8n </tspan><tspan fill="#8b949e">→ </tspan><tspan fill="#3fb950">coordinates</tspan></text></g>
 <g class="l" style="animation-delay:2.92s"><text x="44.8" y="190"><tspan fill="#58a6ff">2026 rebuild</tspan></text><text x="196.0" y="190"><tspan fill="#3fb950">FastAPI </tspan><tspan fill="#8b949e">+ </tspan><tspan fill="#3fb950">YOLO11n </tspan><tspan fill="#8b949e">+ </tspan><tspan fill="#3fb950">WebSocket map</tspan><tspan fill="#8b949e">  with AI</tspan></text></g>
-<g class="l" style="animation-delay:3.02s"><text x="28" y="232" fill="#db5a86">❯</text><text x="46" y="232" fill="#e6edf3" font-weight="600">ls ~/labs</text><rect class="ty" x="45" y="217" width="81.6" height="20" fill="#0d1117" style="animation:ty 0.40s steps(9) 3.07s forwards"/></g>
-<g class="l" style="animation-delay:3.43s"><text x="832" y="232" fill="#8b949e" text-anchor="end"># coursework</text></g>
-<g class="l" style="animation-delay:3.68s"><text x="44.8" y="253"><tspan fill="#58a6ff">classifiers/  feature-selection/  pca-lda/  adaboost/</tspan></text></g>
-<g class="l" style="animation-delay:3.79s"><text x="44.8" y="274"><tspan fill="#58a6ff">imdb-sentiment/  keras-l2-dropout/</tspan></text></g>
-<g class="l" style="animation-delay:3.90s"><text x="28" y="316" fill="#db5a86">❯</text><text x="46" y="316" fill="#e6edf3" font-weight="600">gh stats --live</text><rect class="ty" x="45" y="301" width="132.0" height="20" fill="#0d1117" style="animation:ty 0.67s steps(15) 3.95s forwards"/></g>
-<g class="l" style="animation-delay:4.57s"><text x="832" y="316" fill="#8b949e" text-anchor="end"># updated 2026-12-26</text></g>
-<g class="l" style="animation-delay:4.82s"><text x="44.8" y="337"><tspan fill="#3fb950">693</tspan><tspan fill="#8b949e"> contributions / 1y  ·  </tspan><tspan fill="#3fb950">22</tspan><tspan fill="#8b949e"> public repos</tspan></text></g>
-<g class="l" style="animation-delay:4.93s"><text x="28" y="358" fill="#db5a86">❯</text><rect class="cur" x="46" y="345" width="8" height="16" fill="#e6edf3"/></g>
+<g class="l" style="animation-delay:3.02s"><text x="28" y="232" fill="#db5a86">❯</text><text x="46" y="232" fill="#e6edf3" font-weight="600">ls ~/projects</text><rect class="ty" x="45" y="217" width="115.2" height="20" fill="#0d1117" style="animation:ty 0.58s steps(13) 3.07s forwards"/></g>
+<g class="l" style="animation-delay:3.61s"><text x="832" y="232" fill="#8b949e" text-anchor="end"># Python, scikit-learn, Keras</text></g>
+<g class="l" style="animation-delay:3.86s"><text x="44.8" y="253"><tspan fill="#58a6ff">imdb-sentiment/  house-prices/</tspan></text></g>
+<g class="l" style="animation-delay:3.97s"><text x="44.8" y="274"><tspan fill="#58a6ff">feature-selection/  pca-lda/  adaboost/</tspan></text></g>
+<g class="l" style="animation-delay:4.08s"><text x="28" y="316" fill="#db5a86">❯</text><text x="46" y="316" fill="#e6edf3" font-weight="600">gh stats --live</text><rect class="ty" x="45" y="301" width="132.0" height="20" fill="#0d1117" style="animation:ty 0.67s steps(15) 4.13s forwards"/></g>
+<g class="l" style="animation-delay:4.75s"><text x="832" y="316" fill="#8b949e" text-anchor="end"># updated 2026-12-26</text></g>
+<g class="l" style="animation-delay:5.00s"><text x="44.8" y="337"><tspan fill="#3fb950">696</tspan><tspan fill="#8b949e"> contributions / 1y  ·  </tspan><tspan fill="#3fb950">22</tspan><tspan fill="#8b949e"> public repos</tspan></text></g>
+<g class="l" style="animation-delay:5.12s"><text x="28" y="358" fill="#db5a86">❯</text><rect class="cur" x="46" y="345" width="8" height="16" fill="#e6edf3"/></g>
 </svg>

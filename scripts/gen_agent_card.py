@@ -2,7 +2,7 @@
 """Generate ``assets/agent-card.svg``, the terminal card in ``README.md``.
 
 The card is a terminal window that "types" a short session: who I am, what the
-capstone is built with, my course labs, and a live stats line pulled from the
+capstone is built with, my machine learning projects, and a live stats line pulled from the
 GitHub GraphQL API. Like ``gen_terryh_snake.py`` it is a single
 self-contained SVG animated with pure CSS keyframes (no JavaScript, no SMIL),
 so it renders when GitHub embeds it with ``<img src="...svg">``.
@@ -118,9 +118,9 @@ def session(s: dict) -> list:
         ("out", [(2, "2026 rebuild", BLUE), (20, "FastAPI ", GREEN), (None, "+ ", DIM), (None, "YOLO11n ", GREEN),
                  (None, "+ ", DIM), (None, "WebSocket map", GREEN), (None, "  with AI", DIM)]),
         ("gap",),
-        ("cmd", "ls ~/labs", "# coursework"),
-        ("out", [(2, "classifiers/  feature-selection/  pca-lda/  adaboost/", BLUE)]),
-        ("out", [(2, "imdb-sentiment/  keras-l2-dropout/", BLUE)]),
+        ("cmd", "ls ~/projects", "# Python, scikit-learn, Keras"),
+        ("out", [(2, "imdb-sentiment/  house-prices/", BLUE)]),
+        ("out", [(2, "feature-selection/  pca-lda/  adaboost/", BLUE)]),
         ("gap",),
         ("cmd", "gh stats --live", f"# updated {s['today']}"),
         ("out", [(2, f"{s['contributions']:,}", GREEN), (None, " contributions / 1y  ·  ", DIM),
@@ -180,7 +180,7 @@ def build_svg(s: dict) -> str:
         y += LINE_H
 
     style = f"""
-    text{{font-family:'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;font-size:{FONT_SIZE}px;white-space:pre}}
+    text{{font-family:Consolas,'JetBrains Mono','SFMono-Regular','Liberation Mono',Menlo,monospace;font-size:{FONT_SIZE}px;white-space:pre}}
     .l{{opacity:0;animation:in .01s linear forwards}}
     @keyframes in{{to{{opacity:1}}}}
     .ty{{transform-box:fill-box;transform-origin:100% 50%}}
@@ -190,7 +190,7 @@ def build_svg(s: dict) -> str:
     @media (prefers-reduced-motion:reduce){{.l{{opacity:1;animation:none!important}}.ty{{display:none}}.cur{{animation:none}}}}
     """
     title = f"{LOGIN} — ~/ml"
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{height}" viewBox="0 0 {W} {height}" role="img" aria-label="Terminal card: TerryH, Machine Learning Engineer. What the capstone is built with, course labs and live GitHub stats.">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{height}" viewBox="0 0 {W} {height}" role="img" aria-label="Terminal card: TerryH, Machine Learning Engineer. What the capstone is built with, machine learning projects and live GitHub stats.">
 <style>{style}</style>
 <rect x="0.5" y="0.5" width="{W - 1}" height="{height - 1}" rx="10" fill="{BG}" stroke="{BORDER}"/>
 <path d="M0.5 10.5a10 10 0 0 1 10-10h{W - 21}a10 10 0 0 1 10 10v24h-{W - 1}z" fill="{BAR}"/>

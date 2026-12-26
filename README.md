@@ -29,46 +29,68 @@ Repo: cdexswzaq0110/cdexswzaq0110
 
 <p align="center">
   <a href="https://cdexswzaq0110.github.io/wisdom-vision.html">
-    <img src="./assets/agent-card.svg" width="100%" alt="終端機卡片：TerryH，機器學習工程師。列出畢業專題智慧視界用到的技術、課程練習和 GitHub 即時統計。" />
+    <img src="./assets/agent-card.svg" width="100%" alt="Terminal card: TerryH, Machine Learning Engineer. What the Wisdom Vision capstone is built with, machine learning projects and live GitHub stats." />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://cdexswzaq0110.github.io/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=flat-square&logo=githubpages&logoColor=white" alt="個人網站" /></a>
+  <a href="https://cdexswzaq0110.github.io/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=flat-square&logo=githubpages&logoColor=white" alt="Website" /></a>
   <a href="https://www.linkedin.com/in/%E6%A8%BA%E8%A3%95-%E9%BB%83-terryh/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:cdexswzaq0110@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=cdexswzaq0110&label=views&color=db5a86&style=flat-square" alt="瀏覽次數" />
+  <img src="https://komarev.com/ghpvc/?username=cdexswzaq0110&label=views&color=db5a86&style=flat-square" alt="Profile views" />
 </p>
 
-### 我是黃樺裕（TerryH Huang），機器學習工程師
+### I'm TerryH Huang (黃樺裕), a machine learning engineer
 
-我在台北，用 Python 訓練電腦視覺模型，也用 C++ 寫感測器的韌體。
+I'm based in Taipei and hold a bachelor's degree in Information Management from Tamkang University. I have a foundation in data structures, algorithms and software development management, and hands-on experience in machine learning and deep learning. My work covers model development, data processing and system integration. After graduating I completed a 522-hour Python AI application engineer programme at the Institute for Information Industry (III).
 
-**畢業專題：[智慧視界](https://cdexswzaq0110.github.io/wisdom-vision.html)**
+**What I can work on**
 
-幫視障者在室內走動的系統。六人合作，我做避障裝置和室內定位。
+- Build, train and evaluate machine learning models in Python (scikit-learn, TensorFlow / PyTorch)
+- Data preprocessing, feature engineering, data cleaning and transformation
+- Hyperparameter tuning, cross-validation and performance optimisation
+- Compare and analyse machine learning algorithms, such as classification and regression models
+- Develop AI applications: image recognition, natural language processing (NLP), large language models (LLM) and data analysis systems
+- Read technical documents and implement the models or algorithms in them, with a foundation in linear algebra, calculus and statistics
+- Work with a team on system development, version control (Git) and software engineering, with training in Agile / Scrum
 
-- **避障**：超音波量出前方距離，越近蜂鳴器響得越密。藍牙一直接不上隊友的 App，我改用內建 Wi-Fi 的 ESP8266，兩週後接通。[看韌體](https://github.com/cdexswzaq0110/Arduino_obstacle_avoidance)
-- **室內定位**：在教室貼 29 種標記，手機拍到後，用微調過的 YOLOv8n 認出是哪一種，再查表換成座標。
-- **現在重做**：2026 年和 AI 協作，改用 FastAPI、YOLO11n 和 WebSocket 即時地圖。[看程式](https://github.com/cdexswzaq0110/Indoor-Positioning-System)　標記下一步換成 AprilTag，因為舊模型認不出轉了方向的標記。
-
-每個技術為什麼這樣選、測試結果如何，寫在[智慧視界的技術選型](https://cdexswzaq0110.github.io/wisdom-vision.html)。
-
-**課程練習**
-
-- **[Machine Learning Labs](https://github.com/cdexswzaq0110/machine-learning-labs)**：用 scikit-learn 比較分類器，做特徵選擇、PCA、LDA、AdaBoost 調參和影評情感分析。
-- **[Deep Learning Labs](https://github.com/cdexswzaq0110/deep-learning-labs)**：用 Keras 預測房價，比較模型大小、L2 和 dropout。
-
-#### 🧰 工具
+### Technical skills
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,cpp,sklearn,tensorflow,pytorch,opencv,fastapi,flask,docker,linux,git,mysql&theme=dark" alt="Python, C++, scikit-learn, TensorFlow, PyTorch, OpenCV, FastAPI, Flask, Docker, Linux, Git, MySQL" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/XGBoost-FF6600?style=flat-square" alt="XGBoost" />
-  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow" />
+  <img src="https://skillicons.dev/icons?i=py,cpp,cs,java,sklearn,pytorch,tensorflow,opencv,fastapi,flask,docker,kubernetes,git,github,linux,mysql,postgres,aws&perline=9&theme=dark" alt="Python, C++, C#, Java, scikit-learn, PyTorch, TensorFlow, OpenCV, FastAPI, Flask, Docker, Kubernetes, Git, GitHub, Linux, MySQL, PostgreSQL, AWS" />
 </p>
 
-<p align="center"><sub>其他作品：<a href="https://github.com/cdexswzaq0110/Agora">Agora</a>，給 AI 寫程式工具用的程式碼審查流程（AI 協作）</sub></p>
+<table>
+  <tr><td><b>Programming</b></td><td>Python, C/C++, SQL, C#, Java</td></tr>
+  <tr><td><b>ML &amp; Modeling</b></td><td>scikit-learn, XGBoost, PyTorch, TensorFlow/Keras, OpenCV, YOLO</td></tr>
+  <tr><td><b>LLM &amp; Agents</b></td><td>RAG, LangChain, Hugging Face, Tool Calling, Claude Code, Codex</td></tr>
+  <tr><td><b>MLOps &amp; Production</b></td><td>Docker, Kubernetes, MLflow, CI/CD, Git/GitHub, Linux</td></tr>
+  <tr><td><b>Backend &amp; Data</b></td><td>pandas, NumPy, FastAPI, Flask, REST API, MySQL, PostgreSQL, Oracle, AWS</td></tr>
+  <tr><td><b>Languages</b></td><td>Chinese (native), English</td></tr>
+</table>
+
+### Projects
+
+**[Wisdom Vision](https://cdexswzaq0110.github.io/wisdom-vision.html): indoor guidance for visually impaired people**<br>
+*C/C++, Arduino, Python, YOLO*
+
+- Six-person capstone, second place in the department's project competition. Computer vision recognises what is ahead, ultrasound measures the distance, and sound tells the user. I was responsible for the indoor positioning and the obstacle sensor.
+- **Indoor positioning**: put up 29 markers around a classroom and fine-tuned a YOLOv8n object detection model on 615 images. Reading a marker gives the position. mAP50-95 on the test set is 0.947.
+- **Model improvement**: a 2026 retest, done with AI, showed that once markers turn by 30 degrees the model reads only 5 of 29, because training had no rotation augmentation. The next version uses AprilTag, which read every marker in simulation. [Rebuild code](https://github.com/cdexswzaq0110/Indoor-Positioning-System)
+- **Obstacle sensor**: wrote the ultrasonic sensor firmware in C++. Bluetooth would not connect to a teammate's app, so I moved to an ESP8266 over Wi-Fi, which did. [Firmware](https://github.com/cdexswzaq0110/Arduino_obstacle_avoidance)
+
+**[Movie review sentiment analysis](https://github.com/cdexswzaq0110/machine-learning-labs/blob/main/Machine%20Learning%20with%20PyTorch%20and%20Scikit-Learn/ML_6.py): six classifiers compared**<br>
+*Python, scikit-learn*
+
+- Cleaned 50,000 IMDb reviews, turned them into TF-IDF features and trained six classifiers, including SVM and random forest.
+- Tuned them with 5-fold cross-validation. SVM had the highest test accuracy at 0.90, followed by logistic regression at 0.89.
+
+**[House price prediction](https://github.com/cdexswzaq0110/deep-learning-labs/blob/main/House%20price%20prediction%20model.ipynb): neural network regression**<br>
+*Python, TensorFlow/Keras*
+
+- Prepared 21,613 house records by splitting dates, standardising features and splitting the data, then trained a neural network regression model.
+- Compared a smaller network, L2 and dropout against overfitting. L2 had the lowest error, about 12.7% of the mean price.
+
+**More code**: [machine-learning-labs](https://github.com/cdexswzaq0110/machine-learning-labs) (feature selection, PCA / LDA, AdaBoost, learning curves), [deep-learning-labs](https://github.com/cdexswzaq0110/deep-learning-labs) and [data-structures-algorithms](https://github.com/cdexswzaq0110/data-structures-algorithms) (C++, with visualisations)
+
+<p align="center"><sub>Also: <a href="https://github.com/cdexswzaq0110/Agora">Agora</a>, a code review workflow for AI coding tools (AI-assisted)</sub></p>
